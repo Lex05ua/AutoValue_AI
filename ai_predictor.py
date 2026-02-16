@@ -9,7 +9,6 @@ X = data[['year', 'mileage', 'engine_power']]
 y = data['price']
 
 model = DecisionTreeRegressor(max_depth=3)
-
 model.fit(X, y)
 
 def predict_price(year, mileage, power):
